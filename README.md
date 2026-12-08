@@ -1,2 +1,4 @@
-# REAR FIRE 3D
-Node 18+; npm start; open http://localhost:3000. Internet access required for Three.js from jsDelivr. W/S move, A/D turn, Space fire, Shift sprint, B toggle shop. Shared cooperative arena, session-based upgrades. Deploy root as Node web service on Render with npm install and npm start. No build step. WebGL required.
+# Duel of the Dumps
+Three-player free-for-all card game. Node 18+; no dependencies.
+Run `npm start`, open http://localhost:3000. On Render use Node, build `npm install`, start `npm start`, root blank. Upload files at ZIP root. Share a room code or invite link. Exactly three players start a ten-second countdown. Use separate browser tabs for local tests (duplicate tabs may copy session storage).
+Choose a starter deck or build 40 cards in the workshop. Legendary limit 1, epic 2, others 3. All cards available. Select hand cards, summon/set, select own monsters for tributes, or click spell targets. Select your attacking monster and then an opponent's monster or direct attack. Respond to attacks with eligible set traps. First three turns have no battle phase. Direct attacks deal 75% damage while three players remain. Last survivor wins. Turn timer 90 seconds. No persistent accounts or ranked matchmaking. Simplified rules, not full Yu-Gi-Oh chains or extra decks. Card art is emoji-based. Server state is in memory.
