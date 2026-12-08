@@ -1,0 +1,2 @@
+# Communal Throne Ultimate
+Install Node 20+, run npm install then npm start. Open http://localhost:3000. On Render upload all files at repository root, build npm install, start npm start. Set ADMIN_PASSWORD in Render environment to override default poo1. Default password is public and unsafe for public hosting. Admin login is per connection. Progress and chat are in memory. /health returns server health. Use one server instance for shared gameplay. No external graphics assets required.
